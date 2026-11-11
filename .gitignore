@@ -1,3 +1,4 @@
 .vercel
 .playwright-mcp/
 .DS_Store
+.wrangler/
