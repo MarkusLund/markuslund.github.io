@@ -18,6 +18,7 @@ const pages = [
 const utilityPages = [
   { file: "404.html", canonical: `${origin}/404.html` },
   { file: "bremselengder-privacy.html", canonical: `${origin}/bremselengder-privacy.html` },
+  { file: "monstertruck-privacy.html", canonical: `${origin}/monstertruck-privacy.html` },
   { file: "profeten-privacy.html", canonical: `${origin}/profeten-privacy.html` },
   { file: "tocalendar/privacy.html", canonical: `${origin}/tocalendar/privacy.html` },
   { file: "sagt/personvern/index.html", canonical: `${origin}/sagt/personvern/` },
